@@ -1,7 +1,7 @@
 #!/usr/bin/python
 # -*- coding: utf-8 -*-
 #########################################################
-## Thai Language Toolkit : version  1.10
+## Thai Language Toolkit : version  1.11
 ## Chulalongkorn University
 ## word_segmentation, syl_segementation written by Wirote Aroonmanakun
 ## Implemented :
@@ -1399,7 +1399,8 @@ def TextAna(alltext,TextOption="par",WordOption="colloc",UDParse="none"):
     txt.DesWrdL = statistics.mean(wrdsyl_lst)
     txt.DesWrdLd = statistics.stdev(wrdsyl_lst)
     txt.DesPL = statistics.mean(parwrd_lst)
-    txt.LdvTTR = txt.DesTotT * 1000 /txt.DesTotW
+#    txt.LdvTTR = txt.DesTotT * 1000 /txt.DesTotW
+    txt.LdvTTR = txt.DesTotT * 100 /txt.DesTotW
     txt.WrdCorrTone = txt.DesCorrToneC * 1000 /txt.DesTotW  ## no of correct tone form and phone
     txt.WrdInCorrTone = txt.DesInCorrToneC * 1000 /txt.DesTotW  ## no of incorrect tone form and phone
     txt.WrdCorrFinal = txt.DesCorrFinalC * 1000 /txt.DesTotW  ## no of correct final consonant กก กด กง กน กม เกย เกอว
